@@ -1,2 +1,2 @@
-Here I will test Dutch, Spanish, French and Portugese translations for DYefremov/DemonEditor
-.
+Here I will test Dutch, Spanish, French and Portugese translations for DYefremov/DemonEditor.
+And try to figure out how this all works...
